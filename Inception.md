@@ -51,7 +51,7 @@
 וגם בלוויין לאפטם את ביצועי מערכת התקשורת.
 
 [סקר שוק](https://github.com/yaelya/Satellite-communication/wiki/Market-Survey)
-
+[תרשים הרעיון המרכזי של המחקר](https://github.com/yaelya/Satellite-communication/wiki/main)
 
 
 </div>
