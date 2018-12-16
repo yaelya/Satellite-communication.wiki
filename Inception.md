@@ -54,7 +54,10 @@
 
 [תרשים הרעיון המרכזי של המחקר](https://github.com/yaelya/Satellite-communication/wiki/main-chart)
 
+[טבלת דרישות](https://github.com/yaelya/Satellite-communication/wiki/Requirements-table)
+
 [ניהול סיכונים](https://github.com/yaelya/Satellite-communication/wiki/Risk-Management)
+
 
 </div>
 
