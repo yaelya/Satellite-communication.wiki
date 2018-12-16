@@ -6,4 +6,5 @@
 •	תעבורת הנתונים הניידים גדלה בסדר גודל כול 5 שנים.
 •	חלקים נרחבים מאוכלוסיית כדור הארץ ללא תקשורת רחבת פס.
 •	תעשיית החלל עוברת מהפכה "New Space"
+# [רקע](https://github.com/yaelya/Satellite-communication/blob/master/image.png)
 </div>
