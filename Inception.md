@@ -50,6 +50,8 @@
 מנגנון זה יכול לשפר את השיטות המקובלות של SITE DIVERSITY גם בקרקע
 וגם בלוויין לאפטם את ביצועי מערכת התקשורת.
 
+[סקר שוק](https://github.com/yaelya/Satellite-communication/wiki/Market-Survey)
+
 
 
 </div>
