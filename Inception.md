@@ -55,6 +55,7 @@
 [תרשים הרעיון המרכזי של המחקר](https://github.com/yaelya/Satellite-communication/wiki/main-chart)
 
 
+
 </div>
 
 
