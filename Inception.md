@@ -7,7 +7,7 @@
 *	חלקים נרחבים מאוכלוסיית כדור הארץ ללא תקשורת רחבת פס.
 *	תעשיית החלל עוברת מהפכה "New Space"
 
-![רקע](https://github.com/yaelya/Satellite-communication/blob/master/beack.png)
+![רקע](https://github.com/yaelya/Satellite-communication/blob/master/imges/beack.png)
 
 # מהפכת החלל “New Space”:
 *	גישות חדשות, שחקנים חדשים
