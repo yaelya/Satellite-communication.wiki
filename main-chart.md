@@ -1,5 +1,5 @@
 
-![main](https://github.com/yaelya/Satellite-communication/blob/master/main.jpg)
+![main](https://github.com/yaelya/Satellite-communication/blob/master/imges/main.jpg)
 
 <div dir="rtl">
 
