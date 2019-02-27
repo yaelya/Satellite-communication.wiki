@@ -65,9 +65,13 @@
 
 # [סיכום ומסקנות](https://github.com/yaelya/Satellite-communication/wiki/%D7%A1%D7%99%D7%9B%D7%95%D7%9D-%D7%95%D7%9E%D7%A1%D7%A7%D7%A0%D7%95%D7%AA)
 
-[טבלת דרישות](https://github.com/yaelya/Satellite-communication/wiki/Requirements-table)
+# נספחים
 
-[ניהול סיכונים](https://github.com/yaelya/Satellite-communication/wiki/Risk-Management)
+## [טבלת דרישות](https://github.com/yaelya/Satellite-communication/wiki/Requirements-table)
+
+## [ניהול סיכונים](https://github.com/yaelya/Satellite-communication/wiki/Risk-Management)
+
+## [תרשים המתאר הנחתה בדרך ללוויין ישירות, ותיאור של תקשורת דרך לווין נוסף ](https://github.com/yaelya/Satellite-communication/blob/master/imges/%D7%AA%D7%A8%D7%A9%D7%99%D7%9D.jpg)
 
 
 </div>
