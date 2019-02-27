@@ -48,22 +48,10 @@
 * [Adaboost](https://github.com/yaelya/Satellite-communication/wiki/Adaboost)
 
 
-# [הבעיה](https://github.com/yaelya/Satellite-communication/wiki/%D7%94%D7%91%D7%A2%D7%99%D7%94)
+# [בעיה](https://github.com/yaelya/Satellite-communication/wiki/%D7%94%D7%91%D7%A2%D7%99%D7%94)
 
-# הפתרון המוצע: 
+# [פתרון](https://github.com/yaelya/Satellite-communication/wiki/%D7%A4%D7%AA%D7%A8%D7%95%D7%9F) 
 
-הנחת בסיס היא שבעזרת אלגוריתם חיזוי יהיה ניתן להוריד את שולי המערכת משמעותית וע"י זה לשפר את יעילות המערכת בעשרות אחוזים dB - 2dB)1).
-
-בעזרת אלגוריתמים נכונים לחיזוי המצב הבא ע"י אנליזה וסינון של מידע המגיע
-מסנסורים רבים במקביל (טרמינלים).
-
-אלגוריתמים אלו צריכים להיות אדפטיביים על מנת לכסות על שינוים במזג אוויר
-במקומות ספציפיים בעקבות תופעות של שינויי אקלים וגאומטריה. אלגוריתמים אלו יכולים להוות גם בסיס למנגנון קבלת החלטות לניתובים מיטיבים עתידיים.
-
-
-מנגנונים אלו יכולים להוות בסיס טוב ל SPACE DIVERSITY מתוזמן ומחושב.
-מנגנון זה יכול לשפר את השיטות המקובלות של SITE DIVERSITY גם בקרקע
-וגם בלוויין לאפטם את ביצועי מערכת התקשורת.
 
 [סקר שוק](https://github.com/yaelya/Satellite-communication/wiki/Market-Survey)
 
