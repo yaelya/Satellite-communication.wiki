@@ -42,10 +42,10 @@
 אנו נבדוק 4 מערכות לומדות וניקח את המהירה והמדויקת ביותר.
 ארבעת המערכות הם:
 
-* [Deep Learning](https://github.com/yaelya/Satellite-communication/wiki/Deep-Learning)
-* [Random Forest](https://github.com/yaelya/Satellite-communication/wiki/Random-Forest)
-* [SVM](https://github.com/yaelya/Satellite-communication/wiki/SVM---Support-Vector-Machine)
-* [Adaboost](https://github.com/yaelya/Satellite-communication/wiki/Adaboost)
+* ###  [Deep Learning](https://github.com/yaelya/Satellite-communication/wiki/Deep-Learning)
+* ###  [Random Forest](https://github.com/yaelya/Satellite-communication/wiki/Random-Forest)
+* ###  [SVM](https://github.com/yaelya/Satellite-communication/wiki/SVM---Support-Vector-Machine)
+* ###  [Adaboost](https://github.com/yaelya/Satellite-communication/wiki/Adaboost)
 
 
 # [בעיה](https://github.com/yaelya/Satellite-communication/wiki/%D7%94%D7%91%D7%A2%D7%99%D7%94)
@@ -67,11 +67,11 @@
 
 # נספחים
 
-## [טבלת דרישות](https://github.com/yaelya/Satellite-communication/wiki/Requirements-table)
+* ## [טבלת דרישות](https://github.com/yaelya/Satellite-communication/wiki/Requirements-table)
 
-## [ניהול סיכונים](https://github.com/yaelya/Satellite-communication/wiki/Risk-Management)
+* ## [ניהול סיכונים](https://github.com/yaelya/Satellite-communication/wiki/Risk-Management)
 
-## [תרשים המתאר הנחתה בדרך ללוויין ישירות, ותיאור של תקשורת דרך לווין נוסף ](https://github.com/yaelya/Satellite-communication/blob/master/imges/%D7%AA%D7%A8%D7%A9%D7%99%D7%9D.jpg)
+* ## [תרשים המתאר הנחתה בדרך ללוויין ישירות, ותיאור של תקשורת דרך לווין נוסף ](https://github.com/yaelya/Satellite-communication/blob/master/imges/%D7%AA%D7%A8%D7%A9%D7%99%D7%9D.jpg)
 
 
 </div>
