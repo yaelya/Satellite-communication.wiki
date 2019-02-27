@@ -61,7 +61,9 @@
 * זמן – tic, toc
 
 
-[סקר שוק](https://github.com/yaelya/Satellite-communication/wiki/Market-Survey)
+# [סקר שוק](https://github.com/yaelya/Satellite-communication/wiki/Market-Survey)
+
+# [סיכום ומסקנות](https://github.com/yaelya/Satellite-communication/wiki/%D7%A1%D7%99%D7%9B%D7%95%D7%9D-%D7%95%D7%9E%D7%A1%D7%A7%D7%A0%D7%95%D7%AA)
 
 [טבלת דרישות](https://github.com/yaelya/Satellite-communication/wiki/Requirements-table)
 
