@@ -52,10 +52,16 @@
 
 # [פתרון](https://github.com/yaelya/Satellite-communication/wiki/%D7%A4%D7%AA%D7%A8%D7%95%D7%9F) 
 
+# תכנית בדיקות
+
+על כל אלגוריתם ערכנו בדיקות של:
+
+* איכות הסיווג – classification
+* ניבוי – prediction
+* זמן – tic, toc
+
 
 [סקר שוק](https://github.com/yaelya/Satellite-communication/wiki/Market-Survey)
-
-[תרשים הרעיון המרכזי של המחקר](https://github.com/yaelya/Satellite-communication/wiki/main-chart)
 
 [טבלת דרישות](https://github.com/yaelya/Satellite-communication/wiki/Requirements-table)
 
