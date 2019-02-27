@@ -42,7 +42,10 @@
 אנו נבדוק 4 מערכות לומדות וניקח את המהירה והמדויקת ביותר.
 ארבעת המערכות הם:
 
-* [Deep Learning]()
+* [Deep Learning](https://github.com/yaelya/Satellite-communication/wiki/Deep-Learning)
+* [Random Forest](https://github.com/yaelya/Satellite-communication/wiki/Random-Forest)
+* [SVM](https://github.com/yaelya/Satellite-communication/wiki/SVM---Support-Vector-Machine)
+* [Adaboost](https://github.com/yaelya/Satellite-communication/wiki/Adaboost)
 
 
 
