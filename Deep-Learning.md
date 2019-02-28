@@ -4,13 +4,20 @@
 הרשת מאומנת על בסיס למידה מדוגמאות בדומה לתהליך הלמידה האנושי.
 
 <br />
+<br />
+<br />
 
 ![deep learning](https://github.com/yaelya/Satellite-communication/blob/master/imges/DL1.png)
 
+<br />
+<br />
+<br />
 
 ![depp learning](https://github.com/yaelya/Satellite-communication/blob/master/imges/DL2.jpg)
 
+<br />
+<br />
 
-X = a1∙W1 + a2 ∙W2 + a3 ∙W3 = P‏
+**X = a1∙W1 + a2 ∙W2 + a3 ∙W3 = P‏**
 
 </div>
